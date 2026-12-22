@@ -9,3 +9,8 @@ This project was created with create-vinext-app.
 - `pnpm run start` previews the built Worker locally.
 - `pnpm run deploy` deploys the Cloudflare Worker.
 
+
+
+## P0-1 deployment verification
+
+A fresh push-triggered GitHub Actions run is being used to validate the configured Cloudflare deployment credentials and test Worker deployment. Build success alone is not considered deployment acceptance.
